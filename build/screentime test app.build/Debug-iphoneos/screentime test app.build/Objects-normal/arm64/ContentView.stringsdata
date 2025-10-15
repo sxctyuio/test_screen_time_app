@@ -1,0 +1,64 @@
+{
+  "source": "/Users/uthranatarajan/Downloads/test/screentime test app/screentime test app/ContentView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Authorized ✅",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 25
+        }
+      },
+      {
+        "comment": "",
+        "key": "Not authorized ❌",
+        "location": {
+          "startingColumn": 52,
+          "startingLine": 25
+        }
+      },
+      {
+        "comment": "",
+        "key": "Request Screen Time Permission",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 27
+        }
+      },
+      {
+        "comment": "",
+        "key": "Pick apps to manage",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 31
+        }
+      },
+      {
+        "comment": "",
+        "key": "Stop monitoring",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 36
+        }
+      },
+      {
+        "comment": "",
+        "key": "Start monitoring (6 sec test)",
+        "location": {
+          "startingColumn": 55,
+          "startingLine": 36
+        }
+      },
+      {
+        "comment": "",
+        "key": "Test Extension Directly",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 55
+        }
+      }
+    ]
+  },
+  "version": 1
+}

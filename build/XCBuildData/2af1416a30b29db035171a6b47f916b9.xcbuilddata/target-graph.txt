@@ -1,0 +1,4 @@
+Target dependency graph (2 targets)
+Target 'screentime test app' in project 'screentime test app'
+➜ Explicit dependency on target 'DeviceActivityMonitor' in project 'screentime test app'
+Target 'DeviceActivityMonitor' in project 'screentime test app' (no dependencies)

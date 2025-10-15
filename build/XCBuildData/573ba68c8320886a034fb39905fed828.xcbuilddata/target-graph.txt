@@ -1,0 +1,2 @@
+Target dependency graph (1 target)
+Target 'screentime test app' in project 'screentime test app' (no dependencies)

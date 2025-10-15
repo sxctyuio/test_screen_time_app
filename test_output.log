@@ -1,0 +1,8 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild test -scheme "screentime test app" -destination platform=iOS,id=4331d4ada848ad61202f445d0cf081dbae9e7887 "-only-testing:screentime_test_appTests/screentime_test_appTests"
+
+2025-10-12 20:55:25.534 xcodebuild[5509:14502689]  DVTDeviceOperation: Encountered a build number "" that is incompatible with DVTBuildVersion.
+2025-10-12 20:55:25.650 xcodebuild[5509:14502625] [MT] DVTDeviceOperation: Encountered a build number "" that is incompatible with DVTBuildVersion.
+2025-10-12 20:55:26.352 xcodebuild[5509:14502625] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2025-10-12 20:55:26.486 xcodebuild[5509:14502625] Writing error result bundle to /var/folders/4n/gc0tx35n19s4fcl48m0bbgvh0000gn/T/ResultBundle_2025-12-10_20-55-0026.xcresult
+xcodebuild: error: Failed to build project screentime test app with scheme screentime test app.: Tests in the target “screentime_test_appTests” can’t be run because “screentime_test_appTests” isn’t a member of the specified test plan or scheme.
